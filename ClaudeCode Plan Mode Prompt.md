@@ -1,0 +1,3 @@
+# Claude Code Plan Mode Specification Prompt
+
+Read @[filename] and use the AskUserQuestionTool to interview me in detail about all aspects such as technical implementation, UI & UX, concerns, trade-offs, etc. The questions should not be bland or clichéd, and you should approach very deeply to continue the interview until the content is complete. After the interview is finished, update the content in [filename].
